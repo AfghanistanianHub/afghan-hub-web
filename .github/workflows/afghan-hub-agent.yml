@@ -13,7 +13,7 @@ concurrency:
 
 jobs:
   autopilot:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 25
 
     steps:

@@ -12,7 +12,7 @@ concurrency:
 jobs:
   review:
     if: startsWith(github.head_ref || github.ref_name, 'design/final-cross-page-quality-') || startsWith(github.head_ref || github.ref_name, 'design/precision-spacing-')
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v5

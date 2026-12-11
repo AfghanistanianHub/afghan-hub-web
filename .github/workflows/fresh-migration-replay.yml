@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   replay:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 25
 
     steps:

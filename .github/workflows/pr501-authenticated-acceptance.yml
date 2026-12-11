@@ -19,7 +19,7 @@ permissions:
 jobs:
   journeys:
     name: Independent acceptance ${{ matrix.pass }}
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 40
     strategy:
       fail-fast: false

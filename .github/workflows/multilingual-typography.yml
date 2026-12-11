@@ -36,7 +36,7 @@ permissions:
 
 jobs:
   typography:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4

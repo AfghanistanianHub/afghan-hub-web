@@ -17,7 +17,7 @@ permissions:
   contents: read
 jobs:
   phase-a:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 5
     services:
       postgres:
