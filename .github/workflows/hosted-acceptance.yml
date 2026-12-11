@@ -29,7 +29,7 @@ concurrency:
 
 jobs:
   qualify:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 10
     env:
       AUTH_ACCEPTANCE_SUPABASE_URL: https://rurgmyiiytesknsfwjjl.supabase.co
@@ -80,7 +80,7 @@ jobs:
 
   acceptance:
     needs: qualify
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 15
     strategy:
       fail-fast: false

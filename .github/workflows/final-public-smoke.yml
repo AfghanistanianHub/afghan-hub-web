@@ -14,7 +14,7 @@ permissions:
   contents: read
 jobs:
   public-smoke:
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
